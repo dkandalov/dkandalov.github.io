@@ -4,6 +4,13 @@ title: Public speaking
 permalink: public-speaking
 ---
 
+### 2027
+
+| Dates   | Event                                                                               | Talk                                                                                  |
+|---------|-------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|
+| 5-6 May | [Re:Build](https://rebuildcon.uk) | TBC: Live Coding AI Agent,<br>Self-modifying IDE with LivePlugin |
+{:.post-table}
+
 ### 2026
 
 | Dates   | Event                                                                               | Talk                                                                                  |
