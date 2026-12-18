@@ -8,7 +8,7 @@ permalink: public-speaking
 
 | Dates   | Event                                                                               | Talk                                                                                  |
 |---------|-------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|
-| 5-6 May | [Re:Build](https://rebuildcon.uk) | TBC: Live Coding AI Agent,<br>Self-modifying IDE with LivePlugin |
+| 5-6 May | [Re:Build](https://rebuildcon.uk) | TBC: Live Coding AI Agent,<br>Self-Modifying IDEs: Is This the Future?|
 {:.post-table}
 
 ### 2026
