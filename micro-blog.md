@@ -3,6 +3,12 @@ layout: post
 permalink: /micro-blog/
 ---
 
+#### 2026/12/18
+I slopped some MCP tools into [LivePlugin](https://github.com/dkandalov/live-plugin) to run actions, read IDE UI, control keyboard/mouse, etc. And I'm impressed that agents can now "create" (I guess "adapt until it compiles") working plugins with prompts like: "make a tool window with visualisation similar to [CodeCity](https://wettel.github.io/codecity.html)" 🤨 To be released soon!
+
+<img src="../assets/images/micro-blog/2026-12-18.webp" width="70%" height="70%"/>
+
+
 #### 2026/11/06
 If there is a2ui protocol, shouldn't there also be u2ai? (Yes, I also wonder who thought it was a good idea to drop 'i'.) For example, you want an LLM to "see" and interact with the UI in an existing app without writing custom tools or an MCP server.
 
